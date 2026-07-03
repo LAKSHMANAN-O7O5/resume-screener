@@ -1,0 +1,19 @@
+# interview preparation document
+Resume_Screener_Interview_Prep.docx
+
+# Python Virtual Environment
+.venv/
+venv/
+ENV/
+
+# IDEs and Editors
+.idea/
+.vscode/
+
+# Backend / Python bytecode & Environment secrets
+__pycache__/
+*.py[cod]
+.env
+
+# Frontend dependencies (if applicable)
+frontend/node_modules/
